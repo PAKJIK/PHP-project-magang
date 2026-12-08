@@ -1,4 +1,4 @@
-<?php
+git <?php
 /**
  * Model Hasil Ranking
  * Query database untuk manajemen hasil ranking akhir
