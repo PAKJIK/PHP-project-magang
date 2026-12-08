@@ -1,0 +1,1 @@
+user_id|i:1;username|s:5:"admin";nama_lengkap|s:22:"Administrator Dukcapil";email|s:25:"admin@dukcapil-agam.go.id";foto|s:0:"";role|s:5:"admin";flash|a:3:{s:4:"type";s:7:"success";s:7:"message";s:39:"Selamat datang, Administrator Dukcapil!";s:5:"title";s:14:"Login Berhasil";}
